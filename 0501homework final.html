@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: black;
+            background-image: url(https://gw.alicdn.com/imgextra/i1/666937982/O1CN01V65REP28po5T0hYSS_!!666937982.jpg_Q75.jpg_.webp);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .Sun {
+            /* background-color: aqua; */
+            width: 500px;
+            height: 500px;
+            background-image: url(https://taea.tn.edu.tw/taea_file/api/images/get/843); 
+            background-size: 107%;
+            background-position: center;
+            position: relative;
+            border-radius: 50%;
+            animation-name: Sun;
+            animation-duration: 1000s; 
+            animation-iteration-count: infinite;
+
+
+        }
+
+        .road {
+            border-radius: 50%; 
+            border: 0.5px solid white;
+            position: absolute;
+            transform-origin: center center;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-1 {
+            /* background-color: rgb(188, 205, 5); */
+            width: 600px;
+            height: 600px;
+            animation-name: road-1;
+            animation-duration: 150s; 
+            
+
+        }
+
+        .Mercury {
+            /* background-color: blue; */
+            width: 30px;
+            height: 30px;
+            background-image: url(https://png.pngtree.com/png-clipart/20231021/original/pngtree-mercury-watercolor-planet-png-image_13392783.png);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -15px;
+            transform: translate(-50%, -100%);
+            animation-name: Mercury;
+            animation-duration: 180s;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-2 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 800px;
+            height: 800px;
+            animation-name: road-2;
+            animation-duration: 170s; 
+
+
+        }
+
+        .Venus {
+            /* background-color: blue; */
+            width: 50px;
+            height: 50px;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_SEnxCmer-nPywNExymRRIwpLEYbcfsgi5Q&s);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -25px;
+            transform: translate(-50%, -100%);
+            animation-name: Venus;
+            animation-duration: 200s;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-3 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 1000px;
+            height: 1000px;
+            animation-name: road-3;
+            animation-duration: 190s; 
+
+
+        }
+
+        .Earth {
+            /* background-color: blue; */
+            width: 45px;
+            height: 45px;
+            background-image: url(https://cdn.pixabay.com/photo/2011/12/13/14/28/earth-11009_1280.jpg);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -22.5px;
+            transform: translate(-50%, -100%);
+            animation-name: Earth;
+            animation-duration: 140s;
+            animation-iteration-count: infinite;
+
+        }
+        .earth-road{
+            
+        }
+
+        .road-4 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 1200px;
+            height: 1200px;
+            animation-name: road-4;
+            animation-duration: 210s; 
+
+
+        }
+
+        .Mars {
+            background-color: blue;
+            width: 35px;
+            height: 35px;
+            background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/1200px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -17.5px;
+            transform: translate(-50%, -100%);
+            animation-name: Mars;
+            animation-duration: 160s;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-5 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 1400px;
+            height: 1400px;
+            animation-name: road-5;
+            animation-duration: 230s; 
+
+
+
+        }
+
+        .Jupiter {
+            background-color: rgb(0, 255, 179);
+            width: 100px;
+            height: 100px;
+            background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/1200px-Jupiter_OPAL_2024.png);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -50px;
+            transform: translate(-50%, -100%);
+            animation-name: Jupiter;
+            animation-duration: 30s;
+            animation-iteration-count: infinite;
+
+        }
+        .circle{
+            background-color: aqua;
+            width: 180px;
+            height: 25px;
+            border: 1px;
+            
+
+        }
+
+        .road-6 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 1600px;
+            height: 1600px;
+            animation-name: road-6;
+            animation-duration: 250s; 
+
+        }
+
+        .Saturn {
+            background-color: rgb(235, 47, 166);
+            width: 100px;
+            height: 100px;
+            background-image: url(https://wenhui.whb.cn/u/cms/www/201812/20151848mumn.jpg);
+            border-radius: 50%;
+            background-size: 140%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -50px;
+            transform: translate(-50%, -100%);
+            animation-name: Saturn;
+            animation-duration: 40s;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-7 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 1800px;
+            height: 1800px;
+            animation-name: road-7;
+            animation-duration: 270s; 
+
+        }
+
+        .Uranus {
+            background-color: rgb(235, 47, 166);
+            width: 60px;
+            height: 60px;
+            background-image: url(https://www-ws.gov.taipei/001/Upload/439/relpic/56694/9310485/f70e85f2-1443-4fd7-8a67-429b955f9baa.jpg);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -30px;
+            transform: translate(-50%, -100%);
+            animation-name: Uranus;
+            animation-duration: 100s;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-8 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 2000px;
+            height: 2000px;
+            animation-name: road-8;
+            animation-duration: 290s; 
+
+        }
+
+        .Neptune {
+            background-color: rgb(22, 146, 194);
+            width: 65px;
+            height: 65px;
+            background-image: url(https://img.ltn.com.tw/Upload/news/600/2019/03/28/phpTDk40m.jpg);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -32.5px;
+            transform: translate(-50%, -100%);
+            animation-name: Neptune;
+            animation-duration: 80s;
+            animation-iteration-count: infinite;
+
+        }
+
+        .road-9 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 2200px;
+            height: 2200px;
+            animation-name: road-9;
+            animation-duration: 310s; 
+        }
+
+        .Pluto {
+            background-color: rgb(22, 146, 194);
+            width: 15px;
+            height: 15px;
+            background-image: url(https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -7.5px;
+            transform: translate(-50%, -100%);
+            animation-name: Neptune;
+            animation-duration: 70s;
+            animation-iteration-count: infinite;
+        }
+        .road-10 {
+            /*  background-color: rgb(188, 205, 5); */
+            width: 2500px;
+            height: 2500px;
+            animation-name: road-10;
+            animation-duration: 310s; 
+            border: unset;
+        }
+        .UFO {
+            width: 200px;
+            height: 200px;
+            background-image: url(https://png.pngtree.com/png-clipart/20240316/original/pngtree-flying-saucer-ufo-png-image_14605342.png);
+            border-radius: 50%;
+            background-size: 115%;
+            background-position: center;
+            position: absolute;
+            left: 50%;
+            top: -40px;
+            transform: translate(-50%, -100%);
+
+        }
+        
+
+        @keyframes Sun {
+            0% {
+                transform: rotate(3600deg);
+            }
+        }
+
+        @keyframes road-1 {
+            0% {
+
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                
+                transform: rotate(-3600deg);
+            } 
+        }
+
+        @keyframes Mercury {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes road-2 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Venus {
+            0% {
+                transform: rotate(-3600deg);
+            }
+
+            100% {
+                transform: rotate(3600deg);
+            }
+        }
+
+        @keyframes road-3 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Earth {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes road-4 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Mars {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes road-5 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Jupiter {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes road-6 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Saturn {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes road-7 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Uranus {
+            0% {
+                transform: rotate(-3600deg);
+            }
+
+            100% {
+                transform: rotate(3600deg);
+            }
+        }
+
+        @keyframes road-8 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Neptune {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes road-9 {
+
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+
+        @keyframes Pluto {
+            0% {
+                transform: rotate(3600deg);
+            }
+
+            100% {
+                transform: rotate(-3600deg);
+            }
+        }
+        @keyframes road-10{
+            0% {
+                transform: rotate(-3600deg);
+            }
+
+            100% {
+                transform: rotate(3600deg);
+            }
+        }
+
+
+        @keyframes alien{
+        0% {
+                left: 0;
+                top: 0;
+                transform: translate(-100%, -100%);
+            }
+
+            25% {
+                left: 100%;
+                top: 0;
+                transform: translate(0, -100%);
+            }
+
+            50% {
+                left: 100%;
+                top: 100%;
+                transform: translate(0, 0);
+
+            }
+
+            75% {
+                left: 0%;
+                top: 100%;
+                transform: translate(-100%, 0);
+
+            }
+
+            100% {
+                left: 0;
+                top: 0;
+                transform: translate(-100%, -100%);
+            }
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+    <div class="Sun"></div>
+    <div class="road road-1">
+        <div class="Mercury"></div>
+    </div>
+    <div class="road road-2">
+        <div class="Venus"></div>
+    </div>
+    <div class="road road-3">
+        <div class="Earth"></div>
+    </div>
+    <div class="road road-4">
+        <div class="Mars"></div>
+    </div>
+    <div class="road road-5">
+        <div class="Jupiter"></div>
+    </div>
+    <div class="road road-6">
+        <div class="Saturn"></div>
+    </div>
+    <div class="road road-7">
+        <div class="Uranus"></div>
+    </div>
+    <div class="road road-8">
+        <div class="Neptune"></div>
+    </div>
+    <div class="road road-9">
+        <div class="Pluto"></div>
+    </div>
+    <div class="road road-10">
+        <div class="UFO"></div>
+    </div>
+    
+</body>
+
+</html>
